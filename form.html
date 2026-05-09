@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Survey Form</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="layout.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <ul class="nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="breeds.html">Cat Breeds</a></li>
+        <li><a href="care.html">Care Tips</a></li>
+        <li><a href="form.html">Cat Form</a></li>
+    </ul>
+</nav>
+
+<header>
+    <h1>?? Cat Lover Survey</h1>
+</header>
+
+<!-- Tutorial 7: FORM START -->
+<form>
+
+    <!-- Tutorial 7: Fieldset 1 -->
+    <fieldset>
+        <legend>Personal Info</legend>
+
+        <!-- Tutorial 7: text input + required + pattern -->
+        <label>Name:</label>
+        <input type="text" required minlength="3" maxlength="20" pattern="[A-Za-z ]+">
+
+        <!-- Tutorial 7: email (mobile keyboard type) -->
+        <label>Email:</label>
+        <input type="email" required>
+
+        <!-- Tutorial 7: date/time input -->
+        <label>Visit Date:</label>
+        <input type="date">
+    </fieldset>
+
+    <!-- Tutorial 7: Fieldset 2 -->
+    <fieldset>
+        <legend>Cat Preferences</legend>
+
+        <!-- Tutorial 7: radio buttons -->
+        <p>Do you own a cat?</p>
+        <input type="radio" name="owncat" value="yes"> Yes
+        <input type="radio" name="owncat" value="no"> No
+
+        <br><br>
+
+        <!-- Tutorial 7: checkboxes -->
+        <p>Favorite cat traits:</p>
+        <input type="checkbox"> Cute
+        <input type="checkbox"> Playful
+        <input type="checkbox"> Lazy
+
+        <br><br>
+
+        <!-- Tutorial 7: range slider -->
+        <label>How much do you love cats?</label>
+        <input type="range" min="1" max="10">
+
+        <br><br>
+
+        <!-- Tutorial 7: number spinner -->
+        <label>Number of cats you want:</label>
+        <input type="number" min="1" max="10">
+    </fieldset>
+
+    <!-- Tutorial 7: selection list -->
+    <fieldset>
+        <legend>Cat Breed Choice</legend>
+
+        <select required>
+            <option value="">--Select Breed--</option>
+            <option>Persian</option>
+            <option>Siamese</option>
+            <option>Maine Coon</option>
+        </select>
+    </fieldset>
+
+    <!-- Tutorial 7: datalist -->
+    <fieldset>
+        <legend>Favorite Cat Name Ideas</legend>
+
+        <label>Choose a name:</label>
+        <input list="catnames">
+
+        <datalist id="catnames">
+            <option value="Luna">
+            <option value="Milo">
+            <option value="Oliver">
+            <option value="Bella">
+        </datalist>
+    </fieldset>
+
+    <!-- Tutorial 7: textarea -->
+    <fieldset>
+        <legend>Message</legend>
+
+        <textarea rows="5" cols="30" placeholder="Tell us about your cat..."></textarea>
+    </fieldset>
+
+    <!-- Tutorial 7: buttons -->
+    <button type="button" onclick="showAlert()">Submit</button>
+    <button type="reset">Reset</button>
+
+</form>
+
+<!-- Tutorial 9: countdown display -->
+<p id="countdown"></p>
+
+</body>
+</html>

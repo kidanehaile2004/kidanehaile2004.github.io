@@ -1,0 +1,30 @@
+/* FLEXBOX LAYOUT */
+.float-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* FLOAT BOXES */
+.float-box {
+    width: 45%;
+    padding: 10px;
+    background-color: #f5f5dc;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+
+    .nav li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .float-container {
+        flex-direction: column;
+    }
+
+    .float-box {
+        width: 100%;
+    }
+}

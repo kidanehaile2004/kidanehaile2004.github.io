@@ -1,0 +1,28 @@
+/* GENERAL STYLES */
+body {
+    font-family: Arial;
+    background-color: beige;
+    color: brown;
+}
+
+/* NAVIGATION */
+.nav {
+    list-style: none;
+    padding: 0;
+}
+
+.nav li {
+    display: inline;
+    margin-right: 15px;
+}
+
+/* LINK PSEUDO CLASSES */
+a:link { color: orange; }
+a:hover { color: red; }
+a:active { color: sienna; }
+
+/* RESPONSIVE IMAGES (TUTORIAL 5) */
+img {
+    max-width: 100%;
+    height: auto;
+}
